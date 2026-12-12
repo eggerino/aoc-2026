@@ -1,9 +1,9 @@
 .phony: all
 
-all: bin/day1
+all: bin/day1 bin/day2
+
+bin/%: %.c | bin
+	gcc $< -o $@
 
 bin:
 	mkdir -p bin
-
-bin/day1: day1.c | bin
-	gcc day1.c -o bin/day1
