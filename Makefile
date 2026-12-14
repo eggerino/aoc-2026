@@ -3,7 +3,7 @@
 all: bin/day1 bin/day2 bin/day3 bin/day4
 
 bin/%: %.c | bin
-	gcc $< -o $@
+	cc -O3 $< -o $@
 
 bin:
 	mkdir -p bin
