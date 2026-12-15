@@ -1,6 +1,6 @@
 # Advent of Code 2026
 
-My solutions for the advent of code 2026 written C.
+My solutions for the advent of code 2026 written in C.
 
 Build all the programs with
 
